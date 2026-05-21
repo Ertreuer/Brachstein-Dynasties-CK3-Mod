@@ -1,0 +1,128 @@
+﻿der_graf = {
+
+	index = 12050
+	
+	opposites = {
+		der_baron
+		der_abgetriebene
+		der_hinterwaeldler
+		der_brachiale
+		der_pharao_der_lags
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 50
+	intrigue= 50
+	stewardship = 50
+	learning = 50
+	martial = 50
+	prowess = 50
+	health = 15
+
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	attraction_opinion = 25
+
+	monthly_prestige = 40
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	flag = divinity
+	desc = der_graf_desc
+
+}
+
+blut_des_grafen = {
+
+	index = 12051
+
+	opposites = {
+		blut_des_baron
+		blut_des_abgetriebenen
+		blut_des_hinterwaeldlers
+		blut_des_brachialen
+		blut_des_pharaos
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 10
+	intrigue= 10
+	stewardship = 10
+	learning = 10
+	martial = 10
+	prowess = 10
+	health = 15
+	
+	stress_loss_mult = 0.5
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	life_expectancy = 90
+	
+	monthly_prestige = 10
+	
+	inherit_chance = 100
+	child_inheritance_sex = male
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+	
+	desc = blut_des_grafen_desc
+}
+
+der_auserwaelte_des_universum = {
+
+	index = 12052
+	
+	opposites = {
+		der_oberste_heerfuehrer
+		alpha_guenstling
+		prinz_der_finsterniss
+		der_diamantenmeister
+		glitch_in_der_matrix
+		incapable
+	}
+	
+	stress_loss_mult = 1
+	stress_gain_mult = -100
+	
+	scheme_discovery_chance_mult = 0.5
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	hostile_scheme_resistance = 100
+	enemy_hostile_scheme_success_chance_add = -100000
+	enemy_hostile_scheme_success_chance_max_add = -1000
+	
+	flag = is_immortal
+	flag = immortal_visuals
+	flag = immortal_fertility
+	flag = immortal_incapability
+	long_reign_bonus_mult = -1000
+	no_prowess_loss_from_age = yes
+	flag = lower_chance_of_dying_in_combat
+
+	opposite_opinion = 25
+	monthly_prestige = 50
+	attraction_opinion = 25
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	desc = der_auserwaelte_des_universum_desc
+}

@@ -1,0 +1,30 @@
+﻿l_english:
+ divine_creation.0001.title: "Become a [divinity|E]"
+ divine_creation.0001.desc: "The first step on your divine path - choosing your [manifestation|E], the way by which you connect and affect the world.\n\nThe choices avaliable are [avatar|E], [perpendicularity|E] and [prophet|E]."
+ divine_creation.0001.a: "Avatar"
+ divine_creation.0001.b: "Perpendicularity"
+ divine_creation.0001.c: "Prophet"
+
+ divine_creation.0002.title: "Shards: The Basics"
+ divine_creation.0002.desc: "Hello and welcome to Shards! The mod has gotten a bit complex, so I thought you might be able to use a quick primer on how things work. \n\nTo start with, you can become a divinity by using a decision named 'Become a Divinity'. This will give you a [manifestation|E] - either an [avatar|E], [perpendicularity|E] or [prophet|E]. Each has their own strengths and weaknesses, so choose wisely.\n\nYou need to have at least one [devoted|E] to stay connected to the world - if you lose your last one, you will die. You can gain new devoted by answering [prayer|E] from mortals.\n\nYour piety level is determined by your number of devoted - the more devoted you have, the higher your max piety level. Piety is used to power your divine abilities, so keep an eye on it!\n\nYou can view your devoted and manage prayers by using the 'Divine Menu' interaction on yourself. You can also use it on other divinities to see their known devoted (if you have discovered them first). This is one of the major ways you can fight other divinities - by converting or killing their [devoted|E].\n\nYou have many powers as a divinity, all are represented as character interactions. Don't forget to convert counties to your faith for [faith_harvesting|E]!\n\nI highly recommend reading up on the game concepts in this event, and in general - they explain how it all works. Good luck, and may your divine reign be long and glorious!"
+ divine_creation.0002.a: "I understand."
+ 
+ cataclysm_events.0001.title: "Cataclysm: Minor"
+ cataclysm_events.0001.desc: "A wrathful divinity has called down a cataclysm upon your location. The mortals are trying to avoid the destruction, and even you are in danger!"
+ cataclysm_events.0001.a: "Dammnation!"
+
+ cataclysm_events.0002.title: "Cataclysm: Major"
+ cataclysm_events.0002.desc: "A wrathful divinity has called down a cataclysm upon your location. The mortals are trying to avoid the destruction, and even you are in danger!"
+ cataclysm_events.0002.a: "Dammnation!"
+
+ cataclysm_events.0003.title: "Cataclysm: Apocalyptic"
+ cataclysm_events.0003.desc: "A wrathful divinity has called down a cataclysm upon your location. The mortals are trying to avoid the destruction, and even you are in danger!"
+ cataclysm_events.0003.a: "Dammnation!"
+
+ cataclysm_events.0004.title: "Cataclysm"
+ cataclysm_events.0004.desc: "It is done - your wrath manifested as a force of your choice has struck down the [target.GetName], bringing deah and destruction. An earthquake, horrific storm, a burning ray of light or fire raining from the heavens - the form matters little to the dead, and those who are left to remember them."
+ cataclysm_events.0004.a: "My Judgement, passed."
+
+ divine_death.0001.title: "The End"
+ divine_death.0001.desc: "Death comes to us all - even true immortals eventually earn the wrath of a divinity and thus meet their end.\n\nDivinities are different. They are forces beyond compare, eternal and infinite. But their connection to our world is not. You have lost your final [devoted|E], leaving you without a tether.\n\nMaybe one day you will manage to create a new manifestation on this world. Until then, you are as close as a divnity can be to dead."
+ divine_death.0001.a: "....."

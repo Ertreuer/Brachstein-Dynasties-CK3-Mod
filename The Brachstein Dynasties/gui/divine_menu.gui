@@ -1,0 +1,193 @@
+window = {
+	name = "divine_menu"
+	datacontext = "[GetVariableSystem]"
+	position = { 0 30 }
+	parentanchor = center
+	layer = middle
+    size = { 650 800 }
+
+	visible = "[GetPlayer.MakeScope.Var('divine_menu_open').IsSet]"
+
+	using = Window_Size_CharacterList
+	using = Window_Background
+	using = Window_Decoration
+
+	state = {
+		name = _show
+		#trigger_on_create = yes
+		using = Animation_FadeIn_Quick
+		using = Sound_WindowShow_Standard
+	}
+
+	state = {
+		name = _hide
+		using = Animation_FadeOut_Quick
+		using = Sound_WindowHide_Standard
+	}
+
+	vbox = {
+		margin = { 10 20 }
+
+		spacing = 10
+		layoutpolicy_vertical = expanding
+
+
+		header_pattern = {
+			#layoutpolicy_horizontal = expanding
+			size = { 590 50 }
+			blockoverride "header_text"
+			{
+				text = "DEVOTED"
+			}
+			blockoverride "button_close"
+			{
+				onclick = "[GetScriptedGui('divine_menu').Execute( GuiScope.SetRoot( GetPlayer.MakeScope ).End )]"
+			}
+		}
+		scrollbox = {
+			layoutpolicy_horizontal = expanding
+			layoutpolicy_vertical = expanding
+
+			blockoverride "scrollbox_empty"
+			{
+				text = NO_KNOWN_DEVOTED
+				visible = "[IsDataModelEmpty(GetPlayer.MakeScope.GetList('shown_devoted'))]" #blocked at the button, shouldn't see this
+			}
+
+			blockoverride "scrollbox_content" {
+				vbox = {
+					layoutpolicy_horizontal = expanding
+					margin = { 15 15 }
+					spacing = 8
+					fixedgridbox = {
+						name = "characters_grid"
+						datamodel = "[GetPlayer.MakeScope.GetList('shown_devoted')]"
+						addcolumn = 560
+						addrow = 125
+						setitemsizefromcell = yes
+
+						item = {
+							widget = {
+								datacontext = "[Scope.GetCharacter]"
+								size = { 0 125 }
+
+								hbox = {
+									spacing = 5
+
+									background = {
+										using = Background_Area_With_Header
+										margin_right = 7
+										margin_left = 5
+									}
+
+									portrait_head = {}
+
+									vbox = {
+										layoutpolicy_horizontal = expanding
+										layoutpolicy_vertical = expanding
+										margin_top = 3
+
+										hbox = {
+											layoutpolicy_horizontal = expanding
+											text_single = {
+												name = "name"
+												layoutpolicy_horizontal = expanding
+												autoresize = no
+												text = "[Character.GetUINameNoTooltip]"
+												using = Font_Size_Medium
+												align = nobaseline
+												fontsize_min = 14
+												margin_right = 10
+											}
+
+											hbox_skills_grid = {}
+										}
+
+
+										hbox = {
+											layoutpolicy_horizontal = expanding
+											spacing = 5
+											margin_bottom = 5
+
+											hbox = {
+												layoutpolicy_horizontal = expanding
+												layoutpolicy_vertical = expanding
+												minimumsize = { 0 60 }
+												margin_left = 5
+
+												background = {
+													using = Background_Area_Dark
+													margin = { 3 3 }
+													alpha = 0.5
+												}
+
+												# Dynasty
+												widget = {
+													layoutpolicy_vertical = expanding
+													size = { 45 40 }
+
+													coa_house_small = {
+														datacontext = "[Character.GetHouse]"
+														parentanchor = center
+														scale = 0.7
+													}
+												}
+
+												text_single = {
+													name = "piety"
+													layoutpolicy_horizontal = expanding
+													autoresize = no
+													text = "[SelectLocalization( GreaterThanOrEqualTo_CFixedPoint(Scope.ScriptValue('devoted_piety_value'), '(CFixedPoint)0'), 'devoted_piety_value_positive', 'devoted_piety_value_negative' )]"
+													tooltip = "[Scope.GetScriptValueDesc('devoted_piety_value')]"
+													using = Font_Size_Medium
+													align = nobaseline
+													fontsize_min = 14
+													margin_left = 10
+												}
+
+												expand = {}
+
+												hbox = {
+													margin_right = 5
+
+													button_religion_icon = {
+														datacontext = "[Character.GetFaith]"
+														size = { 40 40 }
+													}
+
+													vbox = {
+														datacontext = "[Character.GetCulture]"
+
+														tooltipwidget = {
+															culture_tooltip = {}
+														}
+														using = tooltip_se
+
+														icon = {
+															name = "culture"
+															texture = "gfx/interface/icons/icon_culture.dds"
+															size = { 24 24 }
+														}
+
+														text_single = {
+															layoutpolicy_horizontal = expanding
+															min_width = 60
+															align = center|nobaseline
+															autoresize = no
+															text = "CULTURE_LISTS_WINDOW"
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+	}
+}

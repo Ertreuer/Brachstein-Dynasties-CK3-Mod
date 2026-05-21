@@ -1,0 +1,102 @@
+become_divinity_effect = {
+	trigger_event = divine_creation.0001
+	
+}
+
+set_avatar_trait_level = {
+	remove_trait = avatar_1
+	remove_trait = avatar_2
+	remove_trait = avatar_3
+	remove_trait = avatar_4
+	remove_trait = avatar_5
+	remove_trait = avatar_6
+	if = {
+		limit = {
+			$LEVEL$ = 6
+		}
+		add_trait = avatar_6
+	}
+	else_if = {
+		limit = {
+			$LEVEL$ = 5
+		}
+		add_trait = avatar_5
+	}
+	else_if = {
+		limit = {
+			$LEVEL$ = 4
+		}
+		add_trait = avatar_4
+	}
+	else_if = {
+		limit = {
+			$LEVEL$ = 3
+		}
+		add_trait = avatar_3
+	}
+	else_if = {
+		limit = {
+			$LEVEL$ = 2
+		}
+		add_trait = avatar_2
+	}
+	else_if = {
+		limit = {
+			$LEVEL$ = 1
+		}
+		add_trait = avatar_1
+	}
+	if = {
+		limit = {
+			has_variable = immortal_age
+		}
+		set_immortal_age = var:immortal_age
+	}
+	else = {
+		set_variable = { name = immortal_age value = 20 }
+		set_immortal_age = var:immortal_age
+	}
+}
+
+adjust_piety_level_to_max = {
+	add_piety_level = { value = $MAX$ subtract = piety_level max = 0}
+}
+
+handle_devoted_loss = {
+	set_variable = { name = max_piety_level value = { value = -0 add = devoted_amount } }
+	adjust_piety_level_to_max = { MAX = var:max_piety_level }
+	add_piety_level = -1
+	if = {
+		limit = {
+			NOT = {
+				has_trait = perpendicularity_avatar
+			}
+			devoted_amount = 0
+		}
+		trigger_event = divine_death.0001
+	}
+	set_devoted_piety_gain = yes
+}
+
+set_devoted_piety_gain = {
+	remove_leveled_modifier_all_instances_10 = { MODIFIER = unfaithful_devoted }
+	remove_leveled_modifier_all_instances_50 = { MODIFIER = faithful_devoted }
+	every_secret = {
+		secret_type = secret_devoted
+		secret_target = {
+			save_scope_as = devoted
+		}
+		secret_owner = {
+			if = {
+				limit = {
+					scope:devoted.devoted_piety_value > 0
+				}
+				add_leveled_modifier_50 = { MODIFIER = faithful_devoted LEVEL = scope:devoted.devoted_piety_value }
+			}
+			else = {
+				set_variable = { name = badness_level value = { value = scope:devoted.devoted_piety_value multiply = -1 } } 
+				add_leveled_modifier_10 = { MODIFIER = unfaithful_devoted LEVEL = var:badness_level }
+			}
+		}
+	}
+}

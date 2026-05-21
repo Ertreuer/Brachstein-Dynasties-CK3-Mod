@@ -1,0 +1,4 @@
+﻿NChildbirth = {
+	MOTHER_FERTILITY_REDUCTION_PER_PREVIOUS_CHILD = 0 #0.05
+	EXTRA_CHILDREN_FOR_PLAYERS = 99999 # 2  Num of extra children players can have before reaching living child limit
+}

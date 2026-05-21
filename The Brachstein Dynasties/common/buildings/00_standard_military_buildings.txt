@@ -1,0 +1,333 @@
+﻿###############################
+# Standard Military Buildings #
+###############################
+
+# Regimental Grounds - High Levy, All MaA, High MaA Maintenance
+#	- Farmland, Floodplain
+# Barracks - Normal Levy, Heavy Infantry, Pikemen
+#	- Farmland, Plain, Dryland, Floodplain
+# Warrior Lodges - Poor Levy, Heavy Infantry, Pikemen, Skirmishers, Flat Stationed MaA Pursuit
+#	- Certain Regions: Mountains, Desert Mountains, Hills (certain regions)
+# Hillside Grazing - Poor Levy, Heavy Cavalry, Light Cavalry, Horse Archers
+#	- Certain Regions: Mountains, Desert Mountains, Hills (certain regions)
+# Outposts - Poor Levy, Super Poor Tax, Defensive Advantage, Raid Time, Skirmishers, Archers
+#	- Forest, Taiga, Jungle, Wetland
+# Camel Farms - Poor Levy, Super Poor Tax, Camel Cavalry, Light Cavalry
+#	- Camelry Region: Desert, Floodplain, Oasis, Dryland
+# Horse Pastures - Low Levy, Low tax, Horse Archers, Light Cavalry, Flat Stationed MaA Screen
+#	- Eastern Steppe Region/Steppe Terrain
+# Blacksmiths - Normal Stationed MaA bonuses, Holding Taxes %, Levy Reinforcement, Low Knight Effectiveness
+# Stables - Low Levy, Light Cavalry, Heavy Cavalry
+# Militia Camps - Normal Levy, Archers, Skirmishers
+# Workshops - Late Game Building - Normal Tax, Siege Weapons, Recruitment Cost for Archers/Skirmishers, Maintenance for Archers/Skirmishers
+# Wind Furnaces - Good Tax, Good Stationed MaA bonuses, high Knight Effectiveness
+#	- Wootz Steel Innovation
+
+
+### wind_furnace
+
+wind_furnace_01 = {
+	construction_time = standard_construction_time
+
+	can_construct_potential = {
+		building_requirement_castle_city_church = { LEVEL = 01 }
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_1_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_1
+		stationed_maa_toughness_mult = high_maa_toughness_tier_1
+		monthly_income = good_building_tax_tier_1
+	}
+	character_modifier = {
+		#knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_1
+	}
+	
+	next_building = wind_furnace_02
+
+	type_icon = "icon_building_wind_furnaces.dds"
+	
+	ai_value = {
+		base = 100
+		ai_tier_1_building_modifier = yes
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+
+		modifier = {
+			factor = 0
+			has_holding_type = city_holding
+		}
+		modifier = {
+			factor = 0
+			has_holding_type = church_holding
+		}
+	}
+}
+
+wind_furnace_02 = {
+	construction_time = standard_construction_time
+
+	can_construct_potential = {
+		building_requirement_castle_city_church = { LEVEL = 01 }
+		scope:holder.culture = {
+			has_innovation = innovation_barracks
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_2_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_2
+		stationed_maa_toughness_mult = high_maa_toughness_tier_2
+		monthly_income = good_building_tax_tier_2
+	}
+	character_modifier = {
+		#knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_2
+	}
+	
+	next_building = wind_furnace_03
+	
+	ai_value = {
+		base = 9
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+		modifier = { # Fill all building slots before going for upgrades
+			factor = 0
+			free_building_slots > 0
+		}
+	}
+}
+
+wind_furnace_03 = {
+	construction_time = standard_construction_time
+
+	can_construct_potential = {
+	}
+
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 02 }
+		scope:holder.culture = {
+			has_innovation = innovation_burhs
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_3_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_3
+		stationed_maa_toughness_mult = high_maa_toughness_tier_3
+		monthly_income = good_building_tax_tier_3
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_3
+	}
+	
+	next_building = wind_furnace_04
+	
+	ai_value = {
+		base = 8
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}
+
+wind_furnace_04 = {
+	construction_time = standard_construction_time
+	effect_desc = windfurnaces_effects_desc
+
+	can_construct_potential = {
+	}
+
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 02 }
+		scope:holder.culture = {
+			has_innovation = innovation_burhs
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_4_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_4
+		stationed_maa_toughness_mult = high_maa_toughness_tier_4
+		monthly_income = good_building_tax_tier_4
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_4
+	}
+	
+	next_building = wind_furnace_05
+	
+	ai_value = {
+		base = 7
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}
+
+wind_furnace_05 = {
+	construction_time = standard_construction_time
+	effect_desc = windfurnaces_effects_desc
+
+	can_construct_potential = {
+	}
+
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 03 }
+		scope:holder.culture = {
+			has_innovation = innovation_castle_baileys
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_5_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_5
+		stationed_maa_toughness_mult = high_maa_toughness_tier_5
+		monthly_income = good_building_tax_tier_5
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_5
+	}
+	
+	next_building = wind_furnace_06
+	
+	ai_value = {
+		base = 6
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}
+
+wind_furnace_06 = {
+	construction_time = standard_construction_time
+	effect_desc = windfurnaces_effects_desc
+
+	can_construct_potential = {
+	}
+
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 03 }
+		scope:holder.culture = {
+			has_innovation = innovation_royal_armory
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_6_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_6
+		stationed_maa_toughness_mult = high_maa_toughness_tier_6
+		monthly_income = good_building_tax_tier_6
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_6
+	}
+	
+	next_building = wind_furnace_07
+	
+	ai_value = {
+		base = 5
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}
+
+wind_furnace_07 = {
+	construction_time = standard_construction_time
+	effect_desc = windfurnaces_effects_desc
+
+	can_construct_potential = {
+	}
+	
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 04 }
+		scope:holder.culture = {
+			has_innovation = innovation_royal_armory
+		}
+	}
+	
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+
+	cost_gold = normal_building_tier_7_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_7
+		stationed_maa_toughness_mult = high_maa_toughness_tier_7
+		monthly_income = good_building_tax_tier_7
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_7
+	}
+	
+	next_building = wind_furnace_08
+	
+	ai_value = {
+		base = 4
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}
+
+wind_furnace_08 = {
+	construction_time = standard_construction_time
+	effect_desc = windfurnaces_effects_desc
+
+	can_construct_potential = {
+	}
+
+	can_construct = {
+		building_requirement_castle_city_church = { LEVEL = 04 }
+		scope:holder.culture = {
+			has_innovation = innovation_royal_armory
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		building_requirement_tribal = no
+	}
+	
+	cost_gold = normal_building_tier_8_cost
+	
+	province_modifier = {
+		stationed_maa_damage_mult = high_maa_damage_tier_8
+		stationed_maa_toughness_mult = high_maa_toughness_tier_8
+		monthly_income = good_building_tax_tier_8
+	}
+	character_modifier = {
+		knight_effectiveness_mult = normal_knight_effectiveness_mult_tier_8
+	}
+	
+	ai_value = {
+		base = 3
+		ai_general_building_modifier = yes
+		directive_to_build_military_modifier = yes
+	}
+}

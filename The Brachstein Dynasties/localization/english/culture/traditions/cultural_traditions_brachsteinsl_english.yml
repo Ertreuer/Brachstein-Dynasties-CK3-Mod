@@ -1,0 +1,33 @@
+﻿l_english:
+
+#Ethose
+ethos_faith_of_the_univers_name: "Chosen One of the Universe"
+ethos_faith_of_the_univers_desc: "The universe has blessed this culture with the Count as its messiah"
+
+ethos_der_oberste_heerführer_name: "The Supreme Commander"
+ethos_der_oberste_heerführer_desc: "This culture was blessed with a leader who emerged victorious from every battle and was blessed by the count"
+
+ethos_alpha_guenstling_name: "Alpha minion"
+ethos_alpha_guenstling_desc: "This culture was blessed with one of the count's greatest favorites"
+
+ethos_prinz_der_finsterniss_name: "Prince of Darkness"
+ethos_prinz_der_finsterniss_desc: "The followers of the culture are forever condemned to be led by the hillbilly and never to achieve enlightenment through the count"
+
+ethos_der_diamantenmeister_name: "The Diamond Master"
+ethos_der_diamantenmeister_desc: "They are blessed with the Count's youngest disciple. A man of brute strength, but they say his title was a misunderstanding"
+
+#Maa Tradititons
+tradition_the_count_name: "The Count"
+tradition_the_count_desc: "This culture has access to the Count's powerful warriors"
+
+tradition_the_baron_name: "The Baron"
+tradition_the_baron_desc: "This culture has access to the Baron's powerful warriors"
+
+tradition_the_abgetriebene_name: "The aborted one"
+tradition_the_abgetriebene_desc: "This culture has access to the powerful warriors of the aborted"
+
+tradition_the_hinterwaeldler_name: "The hillbilly"
+tradition_the_hinterwaeldler_desc: "This culture has access to the mighty warriors of the backwoods"
+
+tradition_the_brachiale_name: "The brute"
+tradition_the_brachiale_desc: "This culture has access to the mighty warriors of the brute"

@@ -1,0 +1,17 @@
+﻿set_age_decision = {
+	picture = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+    
+	is_shown = {
+			has_trait = der_auserwaelte_des_universum
+			has_trait = der_oberste_heerfuehrer
+			has_trait = alpha_guenstling
+			has_trait = prinz_der_finsterniss
+			has_trait = der_diamantenmeister
+	}
+	ai_check_interval = 0
+}
+	effect = {
+		custom_tooltip = set_age_decision_effect_tooltip
+		save_scope_as = set_age
+		trigger_event = immortality_set_age.1
+	}

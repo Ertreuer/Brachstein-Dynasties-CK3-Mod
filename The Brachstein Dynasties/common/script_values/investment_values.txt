@@ -1,0 +1,173 @@
+investment_level = {
+	value = 0
+	if = {
+		limit = {
+			has_variable = investment_level_var
+		}
+		add = var:investment_level_var
+	}
+}
+
+investment_level_multiplier = {
+	value = investment_level divide = 4 add = 1
+}
+
+divinity_power_level = {
+	value = 0
+	
+	if = {
+		limit = {
+			has_variable = power_tier_from_counties
+		}
+		add = var:power_tier_from_counties
+	}
+}
+
+max_devoted_amount = 6
+
+devoted_amount = {
+	value = 0
+
+	every_secret = {
+		limit = {
+			secret_type = secret_devoted
+		}
+		add = 1
+	}
+}
+
+devoted_piety_value = {
+	value = 0
+
+	if = {
+		limit = {
+			is_alive = yes
+		}
+
+		add = {
+			value = ai_zeal
+			divide = 10
+			desc = devoted_piety_value.zeal
+		}
+
+		add = {
+			value = investment_level
+			desc = devoted_piety_value.investment_level
+		}
+
+		if = {
+			limit = {
+				num_virtuous_traits = {
+					value = 1
+					faith = faith
+				}
+			}
+			add = {
+				value = 5
+				desc = devoted_piety_value.virtuous_traits
+			}
+		}
+			
+		else_if = {
+			limit = {
+				num_virtuous_traits = {
+					value = 2
+					faith = faith
+				}
+			}
+			add = {
+				value = 10
+				desc = devoted_piety_value.virtuous_traits
+			}
+		}
+
+		else_if = {
+			limit = {
+				num_virtuous_traits = {
+					value = 3
+					faith = faith
+				}
+			}
+			add = {
+				value = 15
+				desc = devoted_piety_value.virtuous_traits
+			}
+		}
+		else_if = {
+			limit = {
+				num_virtuous_traits = {
+					value > 3
+					faith = faith
+				}
+			}
+			add = {
+				value = 20
+				desc = devoted_piety_value.virtuous_traits
+			}
+		}
+
+		if = {
+			limit = {
+				num_sinful_traits = {
+					value = 1
+					faith = faith
+				}
+			}
+			add = {
+				value = -5
+				desc = devoted_piety_value.sinful_traits
+			}
+		}
+			
+		else_if = {
+			limit = {
+				num_sinful_traits = {
+					value = 2
+					faith = faith
+				}
+			}
+			add = {
+				value = -10
+				desc = devoted_piety_value.sinful_traits
+			}
+		}
+
+		else_if = {
+			limit = {
+				num_sinful_traits = {
+					value = 3
+					faith = faith
+				}
+			}
+			add = {
+				value = -15
+				desc = devoted_piety_value.sinful_traits
+			}
+		}
+		else_if = {
+			limit = {
+				num_sinful_traits = {
+					value > 3
+					faith = faith
+				}
+			}
+			add = {
+				value = -20
+				desc = devoted_piety_value.sinful_traits
+			}
+		}
+		if = {
+			limit = {
+				any_immortal_trait = yes
+			}
+			max = {
+				value = 0
+				desc = devoted_piety_value.immortal
+			}
+		}
+		max = 50
+		min = -10
+		floor = yes
+	}
+
+}

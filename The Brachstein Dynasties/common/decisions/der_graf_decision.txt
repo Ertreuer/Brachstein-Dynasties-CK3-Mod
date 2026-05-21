@@ -1,0 +1,31 @@
+﻿der_graf_decision = {
+	
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_adult = yes
+	}
+	
+	is_shown = {
+		NOR = {
+			has_trait = der_graf
+			has_trait = der_baron
+			has_trait = der_abgetriebene
+			has_trait = der_hinterwaeldler
+			has_trait = der_pharao_der_lags
+			has_trait = der_brachiale
+		}
+	}
+
+	ai_check_interval = 0
+	
+
+	effect = {
+
+		add_trait_force_tooltip = der_graf
+		add_trait_force_tooltip = blut_des_grafen
+		add_trait_force_tooltip = der_auserwaelte_des_universum
+	}
+}

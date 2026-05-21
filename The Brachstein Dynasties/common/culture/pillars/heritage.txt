@@ -1,0 +1,23 @@
+﻿heritage_bruchstein = {
+	type = heritage
+}
+
+heritage_backstein = {
+	type = heritage
+}
+
+heritage_abgerieben = {
+	type = heritage
+}
+
+heritage_hinterwaeldler = {
+	type = heritage
+}
+
+heritage_brachial = {
+	type = heritage
+}
+
+heritage_unterdrueckt = {
+	type = heritage
+}

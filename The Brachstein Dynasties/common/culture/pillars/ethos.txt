@@ -1,0 +1,112 @@
+﻿ethos_faith_of_the_univers = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.5
+		negate_health_penalty_add = 0.5
+		monthly_lifestyle_xp_gain_mult = 0.10
+	}
+	province_modifier = {
+		build_speed = -0.2
+	}
+	county_modifier = {
+		development_growth_factor = 0.4
+	}
+	ai_will_do = {
+		value = 1
+	}
+}
+
+ethos_der_oberste_heerfuehrer = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.7
+		negate_health_penalty_add = 0.4
+		monthly_lifestyle_xp_gain_mult = 0.2
+	}
+	province_modifier = {
+		build_speed = 0.2
+	}
+	county_modifier = {
+		development_growth_factor = 0.3
+	}
+	ai_will_do = {
+		value = 1
+	}
+}
+
+ethos_alpha_guenstling  = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.2
+		negate_health_penalty_add = -0.5
+		monthly_lifestyle_xp_gain_mult = 0.3
+	}
+	province_modifier = {
+		build_speed = 0.4
+	}
+	county_modifier = {
+		development_growth_factor = 0.4
+	}
+	ai_will_do = {
+		value = 1
+	}
+}
+
+ethos_prinz_der_finsterniss = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.5
+		negate_health_penalty_add = 0.5
+		monthly_lifestyle_xp_gain_mult = 0.5
+		vassal_opinion = 50
+		powerful_vassel_opinion = 50
+		monthly_dynasty_prestige_mult = 0.3
+		prowess = 10
+	}
+	province_modifier = {
+		build_speed = 0.2
+	}
+	county_modifier = {
+		development_growth_factor = 2
+		domain_tax_mult = 2
+	}
+	ai_will_do = {
+		value = 1
+	}
+}
+
+ethos_der_diamantenmeister = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.6
+		negate_health_penalty_add = 0.7
+		monthly_lifestyle_xp_gain_mult = 0.15
+	}
+	province_modifier = {
+		build_speed = 0.2
+	}
+	county_modifier = {
+		development_growth_factor = 0.5
+	}
+	ai_will_do = {
+		value = 1
+	}
+}
+
+ethos_der_Unterdrueckte  = {
+	type = ethos 
+	character_modifier = {
+		hard_casualty_modifier = -0.2
+		negate_health_penalty_add = -0.5
+		monthly_lifestyle_xp_gain_mult = 0.3
+	}
+	province_modifier = {
+		build_speed = 0.4
+	}
+	county_modifier = {
+		development_growth_factor = 0.4
+	}
+	ai_will_do = {
+		value = 1
+	}
+}

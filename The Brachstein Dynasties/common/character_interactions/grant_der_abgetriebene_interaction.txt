@@ -1,0 +1,16 @@
+﻿grant_der_abgetriebene_interaction = {
+category = interaction_debug_main
+use_diplomatic_range = no
+ignores_pending_interaction_block = yes
+
+on_accept = {
+	scope:recipient = { 
+		add_trait = der_abgetriebene
+		add_trait = blut_des_abgetriebenen
+		add_trait = alpha_guenstling
+	}
+}
+
+auto_accept = yes
+ai_will_do = 0
+}

@@ -1,0 +1,5 @@
+﻿nick_der_abgetriebene = {}
+nick_der_baron = {}
+nick_der_graf = {}
+nick_der_hinterwaeldler = {}
+nick_der_brachiale = {}

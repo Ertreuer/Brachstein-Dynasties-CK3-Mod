@@ -1,0 +1,13 @@
+@not_a_brachstein_maint_mult = 500
+
+@brachsteins_recruitment_cost = 10000
+@brachsteins_low_maint_cost = 1000
+@brachsteins_high_maint_cost = @[brachsteins_low_maint_cost * not_a_brachstein_maint_mult]
+
+culture_ai_weight_brachsteins = {
+	value = -5000
+	
+	buy_cost = { @brachsteins_recruitment_cost }
+	low_maintanance_cost = { @brachsteins_low_maint_cost }
+	high_maintenance_cost = { @brachsteins_high_maint_cost }
+}

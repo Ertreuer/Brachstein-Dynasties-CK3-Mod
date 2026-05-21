@@ -1,0 +1,11 @@
+﻿l_german:
+nick_der_graf: "Der Graf"
+nick_der_graf_desc: "Diese Person ist Graf [CHARACTER.GetFirstName] von Bruchstein"
+nick_der_baron: "Der Baron"
+nick_der_baron_desc: "Diese Person ist Graf [CHARACTER.GetFirstName] von Backstein"
+nick_der_abgetriebene: "Der Abgetriebene"
+nick_der_abgetriebene_desc: "Diese Person ist [CHARACTER.GetFirstName] der Abgetriebene"
+nick_der_hinterwaeldler: "Der Hinterwäldler"
+nick_der_hinterwaeldler_desc: "Diese Person ist [CHARACTER.GetFirstName] der hinterweltige Hinterwäldler"
+nick_der_brachiale: "Der Brachiale"
+nick_der_brachiale_desc: "Er ist der brachiale angriffs [CHARACTER.GetFirstName]"

@@ -1,0 +1,5 @@
+divine_menu = {
+    effect = {
+        remove_variable = divine_menu_open
+    }
+}

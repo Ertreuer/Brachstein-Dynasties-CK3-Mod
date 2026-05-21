@@ -1,0 +1,671 @@
+﻿schattengarde = {
+
+	type = heavy_infantry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Grafen }
+	}
+
+	damage = 120
+	toughness = 50
+	pursuit = 10
+	screen = 15
+	
+	terrain_bonus = {
+		taiga = { damage = 8 }
+		forest = { damage = 8 }
+	}
+	
+	counters = {
+		pikemen = 2
+		skirmishers = 2
+	}
+
+	
+	winter_bonus = {
+		normal_winter = { toughness = 6 screen = 6 }
+		harsh_winter = { toughness = 6 screen = 6 }
+	}
+	
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 12 }
+	
+	stack = 100
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_infantry
+}
+
+praetorianischegarde = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Grafen }
+	}
+	
+	damage = 175
+	toughness = 105
+	pursuit = 5
+	screen = 30
+	
+	terrain_bonus = {
+		plains = { damage = 50 }
+		drylands = { damage = 50 }
+		hills = { damage = 40 }
+		jungle = { damage = -25 }
+		mountains = { damage = -50 }
+		desert_mountains = { damage = -50 }
+		wetlands = { damage = -75 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 2
+		
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = 0 toughness = 0 }
+		harsh_winter = { damage = 0 toughness = 0 }
+	}
+
+	buy_cost = { gold = 250  }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+bombarden_des_grafen = {
+	
+	type = siege_weapon
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Grafen }
+	}
+	
+	fights_in_main_phase = no
+	
+	damage = 0
+	toughness = 12
+	
+	siege_tier = 4
+	siege_value = 5
+	
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 15 }
+	
+	stack = 10
+	ai_quality = { value = culture_ai_weight_brachsteins}
+	allowed_in_hired_troops = no
+}
+
+die_erwaehlten_des_barons = {
+
+	type = heavy_infantry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Baron }
+	}
+	
+	damage = 95
+	toughness = 55
+	pursuit = 15
+	screen = 10
+	
+	counters = {
+		pikemen = 2
+		skirmishers = 2
+		heavy_infantry = 1
+	}
+	
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 10 }
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_brachsteins
+	}
+	icon = heavy_infantry
+}
+
+die_wilde_jagt = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Baron }
+	}
+	
+	damage = 205
+	toughness = 75
+	pursuit = 30
+	screen = 10
+	
+	terrain_bonus = {
+		plains = { damage = 70 }
+		drylands = { damage = 70 }
+		hills = { damage = 90 }
+		mountains = { damage = -75 }
+		desert_mountains = { damage = -75 }
+		wetlands = { damage = -75 toughness = -50 pursuit = -10 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 1
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -10 toughness = -5 }
+		harsh_winter = { damage = -20 toughness = -10 }
+	}
+
+	buy_cost = { gold = 250 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+die_pfeile_der_rechtschaffenheit = {
+
+	type = archers
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Baron }
+	}
+	
+	damage = 95
+	toughness = 30
+	pursuit = 15
+	screen = 5
+	
+	terrain_bonus = {
+		hills = { damage = 10 toughness = 4 }
+		forest = { toughness = 4 screen = 4 }
+		taiga = { toughness = 4 screen = 4 }
+	}
+
+	counters = {
+		skirmishers = 2
+		pikemen = 2
+		heavy_cavalry =1
+	}
+
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 7 }
+	high_maintenance_cost = { gold = 9 }
+
+	stack = 100
+	ai_quality = { 
+		value = culture_ai_weight_brachsteins
+	}
+}
+
+Jagd_Hunde_der_Schatten = {
+
+	type = heavy_infantry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_hinterwaeldler }
+	}
+
+	damage = 100
+	toughness = 40
+	pursuit = 15
+	screen = 10
+	
+	terrain_bonus = {
+		taiga = { damage = 40 }
+		forest = { damage = -20 }
+		wetlands = { damage = -75 toughness = -30 pursuit = -10 }
+	}
+	
+	counters = {
+		pikemen = 2
+		archers = 1
+		skirmishers = 2
+		heavy_cavalry = 1
+	}
+
+	
+	winter_bonus = {
+		normal_winter = { toughness = 6 screen = 6 }
+		harsh_winter = { toughness = 6 screen = 6 }
+	}
+	
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 10 }
+	
+	stack = 100
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_infantry
+}
+
+Schwerter_des_Ostens = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_hinterwaeldler }
+	}
+	
+	damage = 190
+	toughness = 90
+	pursuit = 40
+	screen = 15
+	
+	terrain_bonus = {
+		taiga = { damage = 75 }
+		plains = { damage = -30 }
+		drylands = { damage = -80 }
+		hills = { damage = -10 }
+		jungle = { damage = -85 }
+		mountains = { damage = 50 }
+		desert_mountains = { damage = 50 }
+		wetlands = { damage = -75 toughness = -10 pursuit = -10 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 2
+		pikemen = 2
+		
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = 20 toughness = 20 }
+		harsh_winter = { damage = 10 toughness = 10 }
+	}
+
+	buy_cost = { gold = 250  }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+Geflüster_der_Wahrheit = {
+	
+	type = siege_weapon
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_hinterwaeldler }
+	}
+	
+	fights_in_main_phase = no
+	
+	damage = 0
+	toughness = 12
+	
+	siege_tier = 4
+	siege_value = 5
+	
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 15 }
+	
+	stack = 10
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	allowed_in_hired_troops = no
+}
+
+die_abgetriebenen = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_abgerieben }
+	}
+	
+	damage = 160
+	toughness = 120
+	pursuit = 15
+	screen = 20
+	
+	terrain_bonus = {
+		plains = { damage = 57 }
+		drylands = { damage = 30 }
+		hills = { damage = -20 }
+		mountains = { damage = -45 }
+		desert_mountains = { damage = -45 }
+		wetlands = { damage = -45 toughness = -10 pursuit = -10 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 1
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -10 toughness = -5 }
+		harsh_winter = { damage = -20 toughness = -10 }
+	}
+
+	buy_cost = { gold = 250 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+die_pfeile_der_einsamkeit = {
+
+	type = archers
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_abgerieben }
+	}
+	
+	damage = 80
+	toughness = 45
+	pursuit = 10
+	screen = 5
+	
+	terrain_bonus = {
+		hills = { damage = 10 toughness = 11 }
+		forest = { toughness = 4 screen = 15 }
+		taiga = { toughness = 4 screen = 12 }
+	}
+
+	counters = {
+		skirmishers = 2
+		pikemen = 2
+		heavy_cavalry = 1
+	}
+
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 7 }
+	high_maintenance_cost = { gold = 9 }
+
+	stack = 100
+	ai_quality = { 
+		value = culture_ai_weight_brachsteins
+	}
+}
+
+zertörer_des_entstelten = {
+
+	type = siege_weapon
+	
+		can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_abgerieben }
+	}
+	
+	fights_in_main_phase = no
+	
+	damage = 0
+	toughness = 12
+	
+	siege_tier = 4
+	siege_value = 5
+	
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 15 }
+	
+	stack = 10
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	allowed_in_hired_troops = no
+}
+
+Die_Brachialen = {
+
+	type = heavy_infantry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_brachialen }
+	}
+	
+	damage = 120
+	toughness = 10
+	pursuit = 20
+	screen = 5
+	
+	counters = {
+		pikemen = 2
+		skirmishers = 2
+		heavy_infantry = 1
+	}
+	
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 10 }
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_brachsteins
+	}
+	icon = heavy_infantry
+}
+
+Die_Brachialen_aber_Brachialer = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_brachialen }
+	}
+	
+	damage = 250
+	toughness = 30
+	pursuit = 30
+	screen = 5
+	
+	terrain_bonus = {
+		hills = { damage = 10 toughness = 4 }
+		forest = { toughness = 4 screen = 4 }
+		taiga = { toughness = 4 screen = 4 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 1
+	}
+
+	winter_bonus = {
+
+	}
+
+	buy_cost = { gold = 250 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+Die_Brachialsten = {
+
+	type = archers
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_brachialen }
+	}
+	
+	damage = 110
+	toughness = 25
+	pursuit = 12
+	screen = 3
+	
+	terrain_bonus = {
+		plains = { damage = 30 }
+		drylands = { damage = 30 }
+		hills = { damage = -20 }
+		mountains = { damage = -75 }
+		desert_mountains = { damage = -75 }
+		wetlands = { damage = -75 toughness = -10 pursuit = -10 }
+	}
+
+	counters = {
+		skirmishers = 2
+		pikemen = 2
+		heavy_cavalry = 1
+	}
+
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 7 }
+	high_maintenance_cost = { gold = 9 }
+
+	stack = 100
+	ai_quality = { 
+		value = culture_ai_weight_brachsteins
+	}
+}
+
+Söhne_des_Zarenreiches = {
+
+	type = heavy_infantry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Unterdrueckten }
+	}
+	
+	damage = 120
+	toughness = 10
+	pursuit = 20
+	screen = 5
+	
+	counters = {
+		pikemen = 2
+		skirmishers = 2
+		heavy_infantry = 1
+	}
+	
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 10 }
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_brachsteins
+	}
+	icon = heavy_infantry
+}
+
+Pferdeherren_des_Zarenreiches = {
+
+	type = heavy_cavalry
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Unterdrueckten }
+	}
+	
+	damage = 250
+	toughness = 30
+	pursuit = 30
+	screen = 5
+	
+	terrain_bonus = {
+		hills = { damage = 10 toughness = 4 }
+		forest = { toughness = 4 screen = 4 }
+		taiga = { toughness = 4 screen = 4 }
+	}
+
+	counters = {
+		archers = 2
+		skirmishers = 1
+	}
+
+	winter_bonus = {
+
+	}
+
+	buy_cost = { gold = 250 }
+	low_maintenance_cost = { gold = 10 }
+	high_maintenance_cost = { gold = 14 }
+	
+	stack = 50
+	ai_quality = { value = culture_ai_weight_brachsteins }
+	icon = heavy_cavalry
+}
+
+Nicos_Bogenschützen = {
+
+	type = archers
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Unterdrueckten }
+	}
+	
+	damage = 110
+	toughness = 25
+	pursuit = 12
+	screen = 3
+	
+	terrain_bonus = {
+		plains = { damage = 30 }
+		drylands = { damage = 30 }
+		hills = { damage = -20 }
+		mountains = { damage = -75 }
+		desert_mountains = { damage = -75 }
+		wetlands = { damage = -75 toughness = -10 pursuit = -10 }
+	}
+
+	counters = {
+		skirmishers = 2
+		pikemen = 2
+		heavy_cavalry = 1
+	}
+
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 7 }
+	high_maintenance_cost = { gold = 9 }
+
+	stack = 100
+	ai_quality = { 
+		value = culture_ai_weight_brachsteins
+	}
+}
+
+picolos_lanzentraeger = {
+
+	type = pikemen
+	
+	can_recruit = {
+		culture = { has_cultural_parameter = unlock_maa_units_des_Unterdrueckten }
+	}
+	
+	damage = 150
+	toughness = 50
+	pursuit = 5
+	screen = 15
+	
+	terrain_bonus = {
+		plains = {
+			damage = 10
+		}
+	}
+
+	counters = {
+		heavy_cavalry = 3
+		light_cavalry = 3
+	}
+
+	winter_bonus = {
+	}
+
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 8 }
+	high_maintenance_cost = { gold = 10 }
+	
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_brachsteins
+	}
+	icon = picos_spartiaten
+}

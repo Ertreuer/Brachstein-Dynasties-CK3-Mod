@@ -1,0 +1,357 @@
+﻿unfaithful_devoted_1 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.01
+    stacking = yes
+}
+    
+unfaithful_devoted_2 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.02
+    stacking = yes
+}
+    
+unfaithful_devoted_3 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.03
+    stacking = yes
+}
+    
+unfaithful_devoted_4 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.04
+    stacking = yes
+}
+    
+unfaithful_devoted_5 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.05
+    stacking = yes
+}
+    
+unfaithful_devoted_6 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.06
+    stacking = yes
+}
+    
+unfaithful_devoted_7 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.07
+    stacking = yes
+}
+    
+unfaithful_devoted_8 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.08
+    stacking = yes
+}
+    
+unfaithful_devoted_9 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.09
+    stacking = yes
+}
+    
+unfaithful_devoted_10 = {
+    icon = piety_negative
+    monthly_piety_gain_mult = -0.10
+    stacking = yes
+}
+faithful_devoted_1 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.01
+    stacking = yes
+}
+    
+faithful_devoted_2 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.02
+    stacking = yes
+}
+    
+faithful_devoted_3 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.03
+    stacking = yes
+}
+    
+faithful_devoted_4 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.04
+    stacking = yes
+}
+    
+faithful_devoted_5 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.05
+    stacking = yes
+}
+    
+faithful_devoted_6 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.06
+    stacking = yes
+}
+    
+faithful_devoted_7 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.07
+    stacking = yes
+}
+    
+faithful_devoted_8 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.08
+    stacking = yes
+}
+    
+faithful_devoted_9 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.09
+    stacking = yes
+}
+faithful_devoted_10 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.10
+    stacking = yes
+}
+    
+faithful_devoted_11 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.11
+    stacking = yes
+}
+    
+faithful_devoted_12 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.12
+    stacking = yes
+}
+    
+faithful_devoted_13 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.13
+    stacking = yes
+}
+    
+faithful_devoted_14 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.14
+    stacking = yes
+}
+    
+faithful_devoted_15 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.15
+    stacking = yes
+}
+    
+faithful_devoted_16 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.16
+    stacking = yes
+}
+    
+faithful_devoted_17 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.17
+    stacking = yes
+}
+    
+faithful_devoted_18 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.18
+    stacking = yes
+}
+    
+faithful_devoted_19 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.19
+    stacking = yes
+}
+    
+faithful_devoted_20 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.20
+    stacking = yes
+}
+    
+faithful_devoted_21 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.21
+    stacking = yes
+}
+    
+faithful_devoted_22 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.22
+    stacking = yes
+}
+    
+faithful_devoted_23 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.23
+    stacking = yes
+}
+    
+faithful_devoted_24 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.24
+    stacking = yes
+}
+    
+faithful_devoted_25 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.25
+    stacking = yes
+}
+    
+faithful_devoted_26 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.26
+    stacking = yes
+}
+    
+faithful_devoted_27 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.27
+    stacking = yes
+}
+    
+faithful_devoted_28 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.28
+    stacking = yes
+}
+    
+faithful_devoted_29 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.29
+    stacking = yes
+}
+    
+faithful_devoted_30 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.30
+    stacking = yes
+}
+    
+faithful_devoted_31 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.31
+    stacking = yes
+}
+    
+faithful_devoted_32 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.32
+    stacking = yes
+}
+    
+faithful_devoted_33 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.33
+    stacking = yes
+}
+    
+faithful_devoted_34 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.34
+    stacking = yes
+}
+    
+faithful_devoted_35 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.35
+    stacking = yes
+}
+    
+faithful_devoted_36 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.36
+    stacking = yes
+}
+    
+faithful_devoted_37 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.37
+    stacking = yes
+}
+    
+faithful_devoted_38 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.38
+    stacking = yes
+}
+    
+faithful_devoted_39 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.39
+    stacking = yes
+}
+    
+faithful_devoted_40 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.40
+    stacking = yes
+}
+    
+faithful_devoted_41 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.41
+    stacking = yes
+}
+    
+faithful_devoted_42 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.42
+    stacking = yes
+}
+    
+faithful_devoted_43 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.43
+    stacking = yes
+}
+    
+faithful_devoted_44 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.44
+    stacking = yes
+}
+    
+faithful_devoted_45 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.45
+    stacking = yes
+}
+    
+faithful_devoted_46 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.46
+    stacking = yes
+}
+    
+faithful_devoted_47 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.47
+    stacking = yes
+}
+    
+faithful_devoted_48 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.48
+    stacking = yes
+}
+    
+faithful_devoted_49 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.49
+    stacking = yes
+}
+    
+faithful_devoted_50 = {
+    icon = piety_positive
+    monthly_piety_gain_mult = 0.50
+    stacking = yes
+}

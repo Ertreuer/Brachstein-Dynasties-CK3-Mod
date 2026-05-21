@@ -1,0 +1,43 @@
+﻿brachsteins_set_nickname = {
+	type = character_event
+	title = brachsteins_set_nickname.t
+	desc = brachsteins_set_nickname.desc
+
+	theme = realm
+
+	left_portait = {
+		character = root
+		animation = personality_honorable
+		
+	}
+	
+	immediate = {
+		play_music_cue = "mx_cue_succession"
+	}
+	
+	option = { # Bist du der Graf?
+		name = brachsteins_set_nickname.option.a
+		set_nickname_effect = { NICKNAME = nick_der_graf }
+	}
+
+	option = { # Bist du der Baron?
+		name = brachsteins_set_nickname.option.b
+		set_nickname_effect = { NICKNAME = nick_der_baron }
+	}
+
+	option = { # Bist du der Abgetriebene?
+		name = brachsteins_set_nickname.option.c
+		set_nickname_effect = { NICKNAME = nick_der_abgetriebene }
+	}
+
+	option = { # Bist du der Brachiale?
+		name = brachsteins_set_nickname.option.d
+		set_nickname_effect = { NICKNAME = nick_der_brachiale }
+	}
+
+        option = { # Bist du der Hinterwäldler?
+		name = brachsteins_set_nickname.option.e
+		set_nickname_effect = { NICKNAME = nick_der_hinterwaeldler }
+	}
+
+}

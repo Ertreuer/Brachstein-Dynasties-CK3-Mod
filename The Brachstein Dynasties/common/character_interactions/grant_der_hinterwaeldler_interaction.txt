@@ -1,0 +1,16 @@
+﻿grant_der_hinterwaeldler_interaction = {
+category = interaction_debug_main
+use_diplomatic_range = no
+ignores_pending_interaction_block = yes
+
+on_accept = {
+	scope:recipient = {
+		add_trait_force_tooltip = der_hinterwaeldler
+		add_trait_force_tooltip = blut_des_hinterwaeldlers
+		add_trait_force_tooltip = prinz_der_finsterniss
+}
+}
+
+auto_accept = yes
+ai_will_do = 0
+}

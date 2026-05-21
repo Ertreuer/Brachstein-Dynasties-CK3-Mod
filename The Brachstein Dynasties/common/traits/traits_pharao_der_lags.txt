@@ -1,0 +1,125 @@
+der_pharao_der_lags = {
+
+	index = 12067
+	
+	opposites = {
+		der_baron
+		der_abgetriebene
+		der_hinterwaeldler
+		der_brachiale
+		der_graf
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 50
+	intrigue= 50
+	stewardship = 50
+	learning = 50
+	martial = 50
+	prowess = 50
+	health = 15
+
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	attraction_opinion = -10
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	flag = divinity
+	desc = der_pharao_der_lags_desc
+}
+
+blut_des_pharaos = { 
+
+	index = 12068 
+	
+	opposites = {
+		blut_des_grafen
+		blut_des_baron
+		blut_des_abgetriebenen
+		blut_des_brachialen
+		blut_des_hinterwaeldlers
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 10
+	intrigue= 10
+	stewardship = 10
+	learning = 10
+	martial = 10
+	prowess = 10
+	health = 15
+	
+	stress_loss_mult = 0.5
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+	
+	monthly_prestige = 10
+	
+	inherit_chance = 100
+	parent_inharitance_sex = male
+	genetic = yes
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+	
+	desc = blut_des_pharaos_desc
+}
+
+glitch_in_der_matrix = { 
+
+	index = 12069
+	
+	opposites = {
+		der_oberste_heerfuehrer
+		alpha_guenstling
+		der_auserwaelte_des_universum
+		prinz_der_finsterniss
+		der_diamantenmeister
+		incapable
+	}
+	
+	stress_loss_mult = 1
+	stress_gain_mult = -100
+	
+	scheme_discovery_chance_mult = 0.5
+	seduce_scheme_phase_duration_add = 100
+	hostile_scheme_resistance = 100
+	enemy_personal_scheme_success_chance_add = -100
+	enemy_hostile_scheme_success_chance_add = -100000
+	enemy_hostile_scheme_success_chance_max_add = -1000
+	
+	flag = is_immortal
+	flag = immortal_visuals
+	flag = immortal_fertility
+	flag = immortal_incapability
+	long_reign_bonus_mult = -1000
+	no_prowess_loss_from_age = yes
+	flag = lower_chance_of_dying_in_combat
+
+	opposite_opinion = 25
+	monthly_prestige = 50
+	attraction_opinion = 25
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	desc = glitch_in_der_matrix_decs
+}

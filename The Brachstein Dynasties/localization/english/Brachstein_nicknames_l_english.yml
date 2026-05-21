@@ -1,0 +1,11 @@
+﻿l_english:
+nick_der_graf: "The Count"
+nick_der_graf_desc: "This person is the Count [CHARACTER.GetFirstName] of Cobblestone"
+nick_der_baron: "The Baron"
+nick_der_baron_desc: "This person is the Baron [CHARACTER.GetFirstName] of Brick"
+nick_der_abgetriebene: "The Aborted one"
+nick_der_abgetriebene_desc: "This personis [CHARACTER.GetFirstName] the Aborted one"
+nick_der_hinterwaeldler: "The Hillbilly"
+nick_der_hinterwaeldler_desc: "This person is [CHARACTER.GetFirstName] the Hillbilly"
+nick_der_brachiale: "The Brute"
+nick_der_brachiale_desc: "He is the Brute attack [CHARACTER.GetFirstName]"

@@ -1,0 +1,16 @@
+﻿grant_der_graf_interaction = {
+category = interaction_debug_main
+use_diplomatic_range = no
+ignores_pending_interaction_block = yes
+
+on_accept = {
+	scope:recipient = { 
+		add_trait_force_tooltip = der_graf
+		add_trait_force_tooltip = blut_des_grafen
+		add_trait_force_tooltip = der_auserwaelte_des_universum
+	}
+}
+
+auto_accept = yes
+ai_will_do = 0
+}

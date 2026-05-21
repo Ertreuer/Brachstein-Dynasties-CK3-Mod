@@ -1,0 +1,295 @@
+﻿tradition_the_count = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_bruchstein
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_Grafen = yes
+	}
+	character_modifier = {
+		knight_limit = 20
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+tradition_the_baron = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_backstein
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_Baron = yes
+	}
+	character_modifier = {
+		knight_limit = 20
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+tradition_the_abgetriebene = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_abgerieben
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_abgerieben = yes
+	}
+	character_modifier = {
+		knight_limit = 20
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+tradition_the_hinterwaeldler = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_hinterwaeldler
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_hinterwaeldler = yes
+	}
+	character_modifier = {
+		knight_limit = 10
+		knight_effectiveness_mult = 0.5
+		development_growth = 2
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+tradition_the_brachiale = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_brachial
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_brachialen = yes
+	}
+	character_modifier = {
+		knight_limit = 20
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}
+
+tradition_der_Unterdrueckte = {
+
+	category = regional
+
+	layers = {
+		0 = martial
+		1 = mena
+		4 = viking.dds
+	}
+	
+	is_shown = { 
+		NOR = {
+			has_cultural_tradition = tradition_warrior_culture
+			has_cultural_tradition = tradition_fp1_coastal_warriors
+		}
+		OR = {
+			AND = {
+				has_cultural_pillar = heritage_unterdrueckt
+				has_fp1_dlc_trigger = no
+			}
+		}
+	}
+	can_pick = {
+		culture_not_pacifistic_trigger = yes
+		scope:character = {
+			government_has_flag = government_is_feudal
+		}
+	}
+	
+	parameters = {
+		unlock_maa_units_des_Unterdrueckten = yes
+	}
+	character_modifier = {
+		knight_limit = 20
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				NOT = {
+					culture_pillar:ethos_bellicose = { is_in_list = traits }
+				}
+			}
+			multiply = 0
+		}
+	}
+}

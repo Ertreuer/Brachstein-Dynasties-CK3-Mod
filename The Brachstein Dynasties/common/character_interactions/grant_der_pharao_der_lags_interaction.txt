@@ -1,0 +1,16 @@
+﻿grant_der_pharao_interaction = {
+category = interaction_debug_main
+use_diplomatic_range = no
+ignores_pending_interaction_block = yes
+
+on_accept = {
+	scope:recipient = {
+		add_traitt_force_tooltip = der_pharao_der_lags
+		add_traitt_force_tooltip = blut_des_pharaos
+		add_traitt_force_tooltip = glitch_in_der_matrix
+	}
+}
+
+auto_accept = yes
+ai_will_do = 0
+}

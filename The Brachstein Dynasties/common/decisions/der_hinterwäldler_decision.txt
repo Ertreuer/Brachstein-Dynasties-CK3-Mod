@@ -1,0 +1,25 @@
+﻿der_hinterwaeldler_decision = {
+	
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+	}
+
+	is_shown = {
+		NOR = {
+			has_trait = der_graf
+			has_trait = der_baron
+			has_trait = der_abgetriebene
+			has_trait = der_hinterwaeldler
+			has_trait = der_pharao_der_lags
+			has_trait = der_brachiale
+		}
+	}
+	ai_check_interval = 0
+
+	effect = {
+		add_trait = der_hinterwaeldler
+		add_trait = blut_des_hinterwaeldlers
+		add_trait = prinz_der_finsterniss
+		
+	}
+}

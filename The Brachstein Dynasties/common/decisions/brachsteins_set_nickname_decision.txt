@@ -1,0 +1,16 @@
+﻿brachsteins_set_nickname_decision = {
+	
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
+	}
+
+	is_shown = {
+		is_landed = yes
+	}
+	ai_check_interval = 0
+
+
+effect = {
+	trigger_event = brachsteins_set_nickname
+}
+}

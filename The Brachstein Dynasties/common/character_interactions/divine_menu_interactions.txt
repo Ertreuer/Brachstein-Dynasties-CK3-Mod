@@ -1,0 +1,56 @@
+divine_menu_interaction = {
+	category = interaction_category_religion
+	icon = religious
+
+	interface_priority = 100
+	desc = divine_menu_interaction_desc
+	
+	is_shown = {
+		scope:recipient = {
+			is_a_divinity = yes
+		}
+	}
+
+	on_accept = {
+		custom_tooltip = opens_divine_menu_tooltip
+		scope:actor = {
+			set_variable_list = shown_devoted
+			clear_variable_list = shown_devoted
+			scope:recipient = {
+				every_secret = {
+					limit = {
+						secret_type = secret_devoted
+						is_known_by = scope:actor						
+					}
+					secret_target = {
+						save_scope_as = devoted
+					}
+					scope:actor = {
+						add_to_variable_list = {
+							name = shown_devoted
+							target = scope:devoted
+						}
+					}
+					
+				}
+			}
+			set_variable = { name = divine_menu_target value = scope:recipient }
+			set_variable = divine_menu_open
+		}	
+	}
+
+	auto_accept = yes
+
+	
+	# AI
+	# ai_targets = {
+	# }
+	# ai_frequency = 12
+
+	# ai_potential = {
+	# }
+
+	# ai_will_do = {
+	# 	base = 0
+	# }
+}

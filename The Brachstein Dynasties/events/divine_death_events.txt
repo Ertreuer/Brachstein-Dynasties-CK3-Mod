@@ -1,0 +1,21 @@
+﻿namespace = divine_death
+
+divine_death.0001 = {
+	title = divine_death.0001.title
+	desc = divine_death.0001.desc
+	theme = death
+
+	left_portrait = root
+	
+	immediate = {
+		play_music_cue = "mx_cue_general_crusade_event_2"
+	}
+	
+	option = {
+		name = divine_death.0001.a
+		add_character_flag = no_ressurection
+		death = { REASON = death_mysterious }
+
+	}
+	
+}

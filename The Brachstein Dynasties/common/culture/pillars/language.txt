@@ -1,0 +1,107 @@
+﻿language_bruchsteinisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_bruchsteinisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_bruchsteinisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}
+
+language_backsteinisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_backsteinisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_backsteinisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}
+
+language_abgeriebenisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_abgeriebenisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_abgeriebenisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}
+
+language_hinterwaeldlerisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_hinterwaeldlerisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_hinterwaeldlerisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}
+
+language_brachialisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_brachialisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_brachialisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}
+
+language_unterdrueckisch = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_unterdrueckisch
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_brachialisch }
+			multiply = 10
+		}
+	}
+	
+	color = swabian
+}

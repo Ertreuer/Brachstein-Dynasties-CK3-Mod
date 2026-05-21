@@ -1,0 +1,149 @@
+der_hinterwaeldler = {
+
+	index = 12058
+	
+	opposites = {
+		der_baron
+		der_abgetriebene
+		der_graf
+		der_brachiale
+		der_pharao_der_lags
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 45
+	intrigue= 45
+	stewardship = 45
+	learning = 45
+	martial = 45
+	prowess = 30
+	health = 15
+
+	attraction_opinion = -30
+	
+	knight_effectiveness_mult = 2
+	men_at_arms_limit = 2
+	title_creation_cost_mult = -0.75
+	monthly_legitimacy_add = 5
+	men_at_arms_maintenance = -0.80
+	heavy_cavalry_recruitment_cost_mult = -1
+	
+	scheme_discovery_chance_mult = 0.8
+	monthly_income = 5
+	monthly_prestige = 40
+	hide_effects = {
+		hide = yes
+		heavy_cavalry_max_size_mult = 50
+		county_opinion_add = 300
+	}
+
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	flag = divinity
+	desc = der_hinterwaeldler_desc
+}
+
+blut_des_hinterwaeldlers = {
+
+	index = 12059 
+	
+	opposites = {
+		blut_des_grafen
+		blut_des_baron
+		blut_des_abgetriebenen
+		blut_des_brachialen
+		blut_des_pharaos
+		incapable
+	}
+	
+	birth = 0
+	random_creation = 0
+	valid_sex = male
+	
+	diplomacy = 10
+	intrigue= 10
+	stewardship = 10
+	learning = 10
+	martial = 10
+	prowess = 10
+	health = 15
+	
+	max_hostile_schemes_add = 2
+	max_personal_schemes_add = 2
+	life_expectancy = 90
+	
+	monthly_prestige = 10
+	
+	inherit_chance = 100
+	child_inheritance_sex = male
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+	
+	flag = divinity
+	
+	desc = blut_des_hinterwaeldlers_desc
+}
+
+prinz_der_finsterniss = {
+
+	index = 12060
+
+	opposites = {
+		der_oberste_heerfuehrer
+		alpha_guenstling
+		der_auserwaelte_des_universum
+		der_diamantenmeister
+		glitch_in_der_matrix
+		incapable
+	}
+	
+	intrigue = 30
+	martial = 30
+	
+	stress_loss_mult = 1
+	stress_gain_mult = -100
+	
+	stress_loss_mult = 0.5
+	enemy_hostile_scheme_success_chance_add = -100000
+	enemy_hostile_scheme_success_chance_max_add = -1000
+
+	ai_war_chance_add = -1000
+	ai_war_cooldown = -100
+	ai_amenity_spending = -1
+	ai_amenity_target_baseline = -1
+	
+	flag = is_immortal
+	flag = immortal_visuals
+	flag = immortal_fertility
+	flag = immortal_incapability
+	long_reign_bonus_mult = -1000
+	no_prowess_loss_from_age = yes
+	flag = lower_chance_of_dying_in_combat
+
+	opposite_opinion = -30
+	monthly_prestige = 50
+	attraction_opinion = -20
+	
+	genetic = no
+	physical = yes
+	good = yes
+	
+	ruler_designer_cost = 0
+	show_in_ruler_designer = yes 
+
+	desc = prinz_der_finsterniss_desc
+}

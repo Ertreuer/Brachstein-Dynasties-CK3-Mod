@@ -1,0 +1,39 @@
+﻿name_list_backstein = {
+	
+	cadet_dynasty_names = {
+		{ "dynnp_von" "Backstein" }
+	}
+	
+	dynasty_names = {
+		{ "dynnp_von" "Backstein" }
+	}
+	
+	male_names = {
+		Levin Lev Levon Levy Levien
+	}
+	female_names = {
+		Leaia Lena Lania Laura Lilli 
+	}
+	
+	dynasty_of_location_prefix = "dynnp_von"
+	
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 50
+	mat_grf_name_chance = 5
+	father_name_chance = 10
+	patronym_suffix_male = "dynnpat_suf_son"
+	patronym_suffix_female = "dynnpat_suf_son"
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 50
+	mother_name_chance = 5
+	
+	mercenary_names = {
+		{ name = "mercenary_company_söhne_des_Levin" }
+		{ name = "mercenary_company_söhne_der_Backsteine" }
+		{ name = "mercenary_company_herolde_des_Baron" }
+		{ name = "mercenary_company_fäuste_des_zorns" }
+		{ name = "mercenary_company_schwerter_des_unaufhaltsamen_ Heerfuerer" }
+	}
+}

@@ -1,0 +1,32 @@
+﻿remove_brachsteins_interaction = {
+category = interaction_debug_main
+use_diplomatic_range = no
+ignores_pending_interaction_block = yes
+
+on_accept = {
+scope:recipient = { 
+			remove_trait = der_graf
+			remove_trait = blut_des_grafen
+			remove_trait = der_auserwaelte_des_universum
+		    remove_trait = der_baron
+			remove_trait = blut_des_baron
+			remove_trait = der_oberste_heerfuehrer
+		    remove_trait = der_hinterwaeldler
+			remove_trait = blut_des_hinterwaeldlers
+			remove_trait = prinz_der_finsterniss
+		    remove_trait = der_abgetriebene
+			remove_trait = blut_des_abgetriebenen
+			remove_trait = alpha_guenstling
+		    remove_trait = der_pharao_der_lags
+			remove_trait = blut_des_pharaos
+			remove_trait = glitch_in_der_matrix
+		    remove_trait = der_brachiale 
+			remove_trait = blut_des_brachialen
+			remove_trait = der_diamantenmeister
+		}
+
+}
+
+auto_accept = yes
+ai_will_do = 0
+}
